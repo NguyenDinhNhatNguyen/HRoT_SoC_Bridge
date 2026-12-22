@@ -1,4 +1,18 @@
-# HRoT_SoC
+# HRoT_SoC_Bridge
+
+Bridge variant of [HRoT_SoC](https://github.com/NguyenDinhNhatNguyen/HRoT_SoC), starting from its tag `do-an-2-final` with the full history.
+
+**Status: no RTL change yet.** Everything below this section describes the baseline.
+
+Planned differences (not implemented):
+
+- The IRQ controller, instruction memory and mailbox merged into one bridge between the Secure and Normal zones.
+- SPI and flash moved to the Secure zone, with the boot flow updated to match.
+- A comparison with the baseline in area, power and attack surface, with measured numbers only.
+
+---
+
+## Baseline
 
 Asymmetric dual-core RISC-V SoC with physical isolation and secure boot (Hardware Root of Trust & Secure Boot).
 Two separate zones: the **Secure** zone (Secure core, Secure ROM, Secure RAM, SHA-256, WDT, debug UART) holds the keys and decides
