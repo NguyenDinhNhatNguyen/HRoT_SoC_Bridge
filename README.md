@@ -1,6 +1,6 @@
 # HRoT_SoC_Bridge
 
-Bridge variant of [HRoT_SoC](https://github.com/NguyenDinhNhatNguyen/HRoT_SoC), starting from its tag `do-an-2-final` with the full history.
+Bridge variant of [HRoT_SoC](https://github.com/NguyenDinhNhatNguyen/HRoT_SoC), starting from its tag `do-an-2-final` with the full history. An extension made after Project 2 / Đồ án 2 (CE206).
 
 **Status: no RTL change yet.** Everything below this section describes the baseline.
 
