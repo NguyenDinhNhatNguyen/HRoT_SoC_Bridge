@@ -7,6 +7,7 @@ Progress, deadlines and the agreed interfaces (I-xx) of the two-zone Secure and 
 | `spec/` | [SoC_Memory_Map.md](spec/SoC_Memory_Map.md) | Address and register map of the two worlds (bus, SYSCSR, UART, GPIO, TIMER, WDT, PLIC, Mailbox, IMEM, interrupts, boot sequence) | Nguyên |
 | `diagrams/` | [README.md](diagrams/README.md) | A set of 21 architecture diagrams and operation flowcharts (overview, each block, Secure Boot, FSM, interrupts, reset, KV260 Pmod pins, VP, FPGA testbed), a multi-page `.drawio` file and PNGs for the report. The labels inside the diagrams are in Vietnamese. | Nguyên |
 | `diagrams/` | `gui/` | Quartus II and Vivado screenshots as evidence for `project/PPA_FPGA.md`: PPA of DE2, DE10, Artix-7, KV260, Basys 3, Arty S7-50 and ZedBoard | Nguyên |
+| `spec/` | [Bridge_Architecture.md](spec/Bridge_Architecture.md) | Bridge variant: baseline, target topology, comparison, tests affected, open questions (B-1, B-2) | Nguyên |
 | `spec/` | [Security_Model.md](spec/Security_Model.md) | Assets, assumed attackers, security requirements SR-01..11 with traceability to RTL and tests, known limits | Nguyên |
 | `spec/` | [SHA256_Register_Map.md](spec/SHA256_Register_Map.md) | Registers and hardware-HAL contract of the SHA-256 block | Phát |
 | `spec/` | [Core_Datapath.md](spec/Core_Datapath.md) | Block diagram of the 5-stage RISC-V core datapath, mapped to RTL modules and the stall/flush/forward signals | Phát |
